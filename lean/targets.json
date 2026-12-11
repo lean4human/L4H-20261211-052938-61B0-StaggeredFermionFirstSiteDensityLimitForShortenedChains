@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-052938-61B0-StaggeredFermionFirstSiteDensityLimitForShortenedChains",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n$ run over the positive integers. For the open staggered fermion chain of length $N=3n-1$ with staggering pattern two, let $\\rho_n^{(1)}(y)$ be the probability that the first site is occupied in the zero-energy ground state in the $n$-particle sector, as defined below. For every fixed real $y$ with $t=|y|>0$ and $t\\ne1$, prove that the sequence converges and that its limit is\n$$\n\\lim_{n\\to\\infty}\\rho_n^{(1)}(y)=\n\\begin{cases}\n\\displaystyle\\frac{1+12t^2+24t^4-(1+8t^2)^{3/2}}{32t^2}, & 0<t<1,\\\\[6pt]\n\\displaystyle\\frac{1-4t^2+8t^4-8t(t^2-1)^{3/2}}{16t^2}, & t>1.\n\\end{cases}\n$$\nThe weak-coupling branch is the expression conjectured for length $3n$ in Equation Seven of the source. Here the conjecture asserts convergence to that explicit value for length $3n-1$.",
+          "title": "First-site density limit for the shortened open staggered fermion chain",
+          "value": "This conjecture determines the first-site occupation probability in the thermodynamic limit on both sides of the critical coupling for the shortened open chain. The weak-coupling formula tests how changing the length class affects the boundary density."
+        },
+        "zh": {
+          "statement": "令 $n$ 取遍正整数。考虑链长为 $N=3n-1$、采用交错方式二的开放费米子链。记 $\\rho_n^{(1)}(y)$ 为下文定义的 $n$ 粒子扇区零能基态中首格点的占据概率。证明：对每个固定的实参数 $y$，若 $t=|y|>0$ 且 $t\\ne1$，则该序列收敛，且\n$$\n\\lim_{n\\to\\infty}\\rho_n^{(1)}(y)=\n\\begin{cases}\n\\displaystyle\\frac{1+12t^2+24t^4-(1+8t^2)^{3/2}}{32t^2}, & 0<t<1,\\\\[6pt]\n\\displaystyle\\frac{1-4t^2+8t^4-8t(t^2-1)^{3/2}}{16t^2}, & t>1.\n\\end{cases}\n$$\n弱耦合分支采用原文式七对链长 $3n$ 所给出的表达式。本猜想断言链长 $3n-1$ 的首格点密度收敛到这个显式值。",
+          "title": "缩短一格的开放交错费米子链首格点密度极限",
+          "value": "这一猜想给出缩短一格的开放链在临界耦合两侧的首格点占据概率极限。弱耦合公式检验改变链长模三余数对边界密度的影响。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Matteo Beccaria",
+          "Christian Hagendorf"
+        ],
+        "locator": "Section Four, subsection Two, part Three, printed page eighteen. The weak-coupling expression refers to Equation Seven in Section Three, subsection Two, part Three, printed page thirteen.",
+        "path": "README.md",
+        "prior_credit": "Matteo Beccaria and Christian Hagendorf proposed both thermodynamic-limit formulas. The original paper credits Liza Huijse and Kareljan Schoutens for the cohomological result on finite-chain ground states.",
+        "revision": "94570c7e685f5e9fe23d8f9c0f6abb226c1bb35a",
+        "sha256": "c91bb3af9e9fdd258c0eeb88014572aabc81c69ff02f8bff024578e03f2ff456"
+      },
+      "state": "preparing",
+      "target_digest": "446e09bbccd307544118b74cddef0b0aa4d77e8a29901f975803eee5ca93d7c1"
+    }
+  }
 }
