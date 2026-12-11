@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The exterior sites have no coordinates. Both physical endpoints can occur in the model, with exclusion only along physical bonds.",
+      "clause": "open_chain",
+      "conclusion": "This is the occupation basis with nearest-neighbour exclusion used in the paper and in the frozen manuscript.",
+      "definitions": "A Boolean value records occupation. The subtype excludes adjacent true values, and particle count is the cardinality of the occupied sites.",
+      "dependencies": "The basis uses finite Boolean functions and a subtype. The hard-core model and open boundaries appear in Section Two, subsection One.",
+      "hypotheses": "Consecutiveness has the usual linear order, with no pair linking the first and last physical sites.",
+      "nonvacuity": "The two-site chain has two admissible one-particle configurations. For every longer allowed length, choosing the first site of each two-site box yields an admissible configuration.",
+      "quantifiers": "For any allowed finite length, the configuration describes every site in the chain and constrains every consecutive pair.",
+      "scope_and_credit": "The occupation representation follows the model setup of Beccaria and Hagendorf on printed pages two and three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first physical site has an empty left prefix. Physical labels divisible by three get unit coupling, including only those present in the chain.",
+      "clause": "dressed_annihilation",
+      "conclusion": "The summed terms form the dressed annihilation supercharge with exactly the second staggering of Equation Two.",
+      "definitions": "An occupied input site must be deleted, with all other occupations fixed and a sign from the number of occupied input sites strictly to its left.",
+      "dependencies": "The integer label of a physical site is one more than its Lean index. The prefix cardinality realizes the standard fermionic sign.",
+      "hypotheses": "The input configuration satisfies exclusion, so an occupied site has empty internal neighbours. Fixed empty exterior sites give identity projectors at the ends.",
+      "nonvacuity": "The first occupied site can be annihilated in the two-site chain, producing the empty configuration with the prescribed nonzero coupling.",
+      "quantifiers": "For each pair of admissible configurations and each physical site, a matrix term is evaluated at the fixed real coupling.",
+      "scope_and_credit": "The dressed operators and the second staggering are from Section Two, subsection One and Equation Two. The left-prefix sign is also visible in Section Four, subsection Two, part One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The same operator formula applies at the shortest length. The admissible parameters for the limit are specified separately by the proposition.",
+      "clause": "hamiltonian",
+      "conclusion": "The matrix implements the source Hamiltonian, whose zero eigenspace supplies the ground states in the selected sector.",
+      "definitions": "The adjoint is the conjugate transpose in an orthonormal complex basis. The Hamiltonian is the sum of both orders of composition with that adjoint.",
+      "dependencies": "This construction uses the frozen supercharge and ordinary complex matrix products. It agrees with the anticommutator defined in Section Two, subsection One.",
+      "hypotheses": "The basis is orthonormal and the matrix convention takes the input as column and the output as row.",
+      "nonvacuity": "The two terms give a sum of squared norms in expectations, so a nonzero kernel vector is a ground state of this positive semidefinite operator.",
+      "quantifiers": "For every finite chain and real coupling the operator is a matrix on the full occupation space.",
+      "scope_and_credit": "Beccaria and Hagendorf define the Hamiltonian on the full admissible space before selecting a fixed particle sector.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is the one-particle, two-site chain. The region of positive coupling magnitude excludes the degenerate zero-coupling point.",
+      "clause": "ground_families",
+      "conclusion": "The admissible sequences are precisely the choices of a nonzero ground-state representative for each positive particle count.",
+      "definitions": "The natural index plus one is the particle count. Each vector has zero coefficients outside that count and is annihilated by the finite-chain Hamiltonian.",
+      "dependencies": "The finite-chain sector statement is cited to Huijse and Schoutens in Section Two, subsection One. Section Two, subsection Two fixes the occupation expansion in the given particle sector.",
+      "hypotheses": "A vector at each size is nonzero, lives on a shortened open chain, and has zero energy at the common coupling.",
+      "nonvacuity": "The source cites existence at each length for the nonzero couplings in question. Choice yields a family, and the explicit existence conjunct prevents vacuous convergence.",
+      "quantifiers": "For each admitted fixed coupling the target requires at least one family, and the limit is quantified over every family satisfying the size-by-size conditions.",
+      "scope_and_credit": "Finite existence and uniqueness up to scaling are background literature. The conjectured conclusion concerns the limiting density of those states.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every allowed chain has at least two sites, so the first coordinate exists. States with zero first-site weight are covered by the same definition.",
+      "clause": "normalized_first_density",
+      "conclusion": "The ratio equals the normalized expectation of the number operator at the first physical site, represented by Lean index zero.",
+      "definitions": "The numerator sums squared moduli on configurations with occupied first site, and the denominator uses squared moduli on all configurations.",
+      "dependencies": "The number operator is diagonal with eigenvalue one for an occupied first site. The paper defines the normalized density in Section Three, subsection One, part Three.",
+      "hypotheses": "The occupation basis is orthonormal and the vector used in numerator and denominator is the same nonzero state.",
+      "nonvacuity": "A nonzero function on a finite set has a nonzero component, hence the sum of squared moduli in the denominator is strictly positive.",
+      "quantifiers": "For every admissible finite vector, the expression sums over all configurations, with the particle sector enforced by zero coefficients elsewhere.",
+      "scope_and_credit": "The observable is the first-site density used again by the authors in Section Four, subsection Two, part Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The magnitude split represents exactly the open weak branch below one and the open strong branch above one.",
+      "clause": "real_parameter",
+      "conclusion": "Changing the sign of the coupling conjugates the supercharge and the Hamiltonian and preserves the normalized first-site density.",
+      "definitions": "The sign map multiplies a basis vector by the parity sign counting its particles on sites with the variable coupling. The displayed limit depends on the coupling magnitude.",
+      "dependencies": "Deleting a particle flips the diagonal sign exactly at a site carrying the variable coupling. Conjugation preserves adjoints and squared moduli.",
+      "hypotheses": "The magnitude is positive and different from one. Changing the sign retains each finite state space and particle count.",
+      "nonvacuity": "The diagonal signs have magnitude one and define an invertible map carrying every nonzero ground-state representative to a nonzero representative.",
+      "quantifiers": "The real parameter is selected first and is then held fixed for the entire sequence of chain lengths.",
+      "scope_and_credit": "The frozen manuscript explains the real-parameter reexpression. The two limit formulas themselves are the conjectures of Beccaria and Hagendorf.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive magnitude keeps the denominator positive. Unit magnitude is outside this branch. The radicand is strictly positive throughout the branch.",
+      "clause": "weak_limit",
+      "conclusion": "The real-valued sequence tends to the explicit weak-coupling expression from Equation Seven, as conjectured for the shortened chain on page eighteen.",
+      "definitions": "The weak closed form has denominator thirty-two times the square of the magnitude and uses the three-halves power of one plus eight times its square.",
+      "dependencies": "Multiplying the radicand by its real square root is equivalent to the power of three halves. Starting the Lean index at zero preserves the positive-particle limit.",
+      "hypotheses": "The magnitude is positive and less than one. At each size the state is a nonzero zero-energy vector in the prescribed particle sector.",
+      "nonvacuity": "Every permitted finite size has a state at this coupling by the cited result, and Lean separately asserts family existence before quantifying over the families.",
+      "quantifiers": "At each fixed coupling magnitude strictly between zero and one, convergence is required for every admissible family as its particle count tends to infinity.",
+      "scope_and_credit": "The shortened-chain weak conjecture is on page eighteen. Its reference to the longer chain supplies the expression in Equation Seven on page thirteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For magnitude greater than one the radicand and denominator are positive. The hypotheses make the else branch of the Lean conditional exactly the strong regime.",
+      "clause": "strong_limit",
+      "conclusion": "The real-valued sequence tends to the explicit strong-coupling value in the final displayed formula of Section Four, subsection Two, part Three.",
+      "definitions": "The strong numerator includes the negative term eight times the magnitude times the three-halves power of its square minus one, and the denominator is sixteen times its square.",
+      "dependencies": "The real square-root product realizes the required power and the filter expresses convergence of the sequence at unbounded natural indices.",
+      "hypotheses": "The magnitude exceeds one. Each finite-chain state is nonzero, has zero energy and is supported on the selected particle count.",
+      "nonvacuity": "The source cites finite-chain ground-state existence at this fixed nonzero coupling. Convergence therefore quantifies over actual ground-state choices.",
+      "quantifiers": "At each fixed coupling magnitude greater than one, convergence is required for every admissible family as its particle count tends to infinity.",
+      "scope_and_credit": "Beccaria and Hagendorf state the strong formula as a conjecture in the final paragraph on printed page eighteen, following the finite-series evidence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b9577e13435ac1df5d19d7199df604f6f86dfc8985502de6ba83a376b25852ad",
+  "repository": "lean4human/L4H-20261211-052938-61B0-StaggeredFermionFirstSiteDensityLimitForShortenedChains",
+  "reviewer_operation": "site-review-_VG-ijJXZh277XwiUiS9tGApqeG3uEUxU5-udgEZt3s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen proposition includes the complete paired noncritical first-site-density conjectures in Section Four, subsection Two, part Three. The model, staggering, particle sector and normalization are traced to the source definitions. The weak branch uses the value in Equation Seven and the strong branch uses the last displayed formula on page eighteen. The real sign symmetry preserves the observable, and the ground-family condition both asserts existence and quantifies the limit over every nonzero representative. The earlier finite endpoint conjecture and the neighbouring projection and norm conjecture have their own separate source statements.",
+  "source_digest": "c91bb3af9e9fdd258c0eeb88014572aabc81c69ff02f8bff024578e03f2ff456",
+  "target_id": "proposition"
+}
