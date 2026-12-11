@@ -24,6 +24,30 @@
           "value": "这一猜想给出缩短一格的开放链在临界耦合两侧的首格点占据概率极限。弱耦合公式检验改变链长模三余数对边界密度的影响。"
         }
       },
+      "review": {
+        "boundary_cases": "The target begins with the two-site chain. Zero coupling is outside the conjectured nonzero branches and permits degeneracy. The shortened-chain density paragraph gives strict noncritical regimes. The two displayed expressions agree at unit magnitude, a point outside the quantified domain.",
+        "correspondence": {
+          "conclusion": "For each allowed coupling a family of finite-chain ground states exists, and the first-site occupation probability of every such family tends to the specified weak or strong limit as the particle count grows.",
+          "correspondence": "Lean indexes sizes by natural numbers starting at zero and adds one to obtain the particle count. The absolute coupling represents both signs by diagonal unitary conjugation, and the products with real square roots implement the two powers of three halves on their respective domains.",
+          "definitions": "The finite matrix model uses hard-core occupation configurations with open ends, signed dressed annihilation at each site, the conjugate-transpose adjoint, and the normalized first-site number expectation.",
+          "hypotheses": "The chain has one fewer site than three times its positive particle count and uses the second staggering. The real coupling is held fixed and its magnitude is positive and different from one. Each finite state is nonzero, has the designated particle number and has zero energy.",
+          "reviewer": "site-review-_VG-ijJXZh277XwiUiS9tGApqeG3uEUxU5-udgEZt3s",
+          "scope": "The independent conjecture concerns the first site for the shortened chain with the second staggering. The cited finite-chain ground-state result supports the existence condition. The finite endpoint ratio in the paper pertains to the chain with exactly three sites per particle.",
+          "source_statement": "In Section Four, subsection Two, part Three, on printed page eighteen, Beccaria and Hagendorf conjecture convergence of the first-site density for the shortened chain. They refer to Equation Seven on printed page thirteen for the weak branch and display the strong branch on page eighteen."
+        },
+        "dependencies": "The frozen file imports Mathlib and defines all model ingredients within the proposition. The paper uses the finite-chain cohomology result for ground-state existence and uniqueness. The limit conjecture asks for analytic convergence and identification of the two explicit values.",
+        "domains": "The amplitudes are complex, the fixed staggered coupling and the density are real, and the particle count ranges over the positive integers. Site indices in Lean begin at zero and count exactly the sites of the open chain.",
+        "evidence": {
+          "audit_sha256": "75da1f28cdaf5b42fe375faafda5337da9935e42d6f24f79f9c8af29c8db0cfa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b9577e13435ac1df5d19d7199df604f6f86dfc8985502de6ba83a376b25852ad"
+        },
+        "nonvacuity": "The paper cites a one-dimensional zero-energy sector for nonzero couplings in each permitted length. The explicit family existence conjunct enforces this support, and every squared norm used as a denominator is positive for a nonzero finite vector.",
+        "preparer": "site-publication-94570c7e685f5e9fe23d8f9c0f6abb226c1bb35a",
+        "reviewer": "site-review-_VG-ijJXZh277XwiUiS9tGApqeG3uEUxU5-udgEZt3s",
+        "source_sha256": "c91bb3af9e9fdd258c0eeb88014572aabc81c69ff02f8bff024578e03f2ff456",
+        "target_digest": "446e09bbccd307544118b74cddef0b0aa4d77e8a29901f975803eee5ca93d7c1"
+      },
       "source": {
         "authors": [
           "Matteo Beccaria",
@@ -35,7 +59,7 @@
         "revision": "94570c7e685f5e9fe23d8f9c0f6abb226c1bb35a",
         "sha256": "c91bb3af9e9fdd258c0eeb88014572aabc81c69ff02f8bff024578e03f2ff456"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "446e09bbccd307544118b74cddef0b0aa4d77e8a29901f975803eee5ca93d7c1"
     }
   }
